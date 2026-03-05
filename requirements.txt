@@ -1,0 +1,6 @@
+distro
+colorama
+termcolor
+pyfiglet
+Pillow
+ascii_magic
